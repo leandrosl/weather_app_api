@@ -41,7 +41,7 @@ services:
       - pgdata:/var/lib/postgresql/data
 
   pgadmin:
-    image: dpage/pgadmin4.8
+    image: dpage/pgadmin4:8
     container_name: weather_api_pgadmin
     depends_on:
       - db
